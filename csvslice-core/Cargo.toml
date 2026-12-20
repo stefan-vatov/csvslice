@@ -1,0 +1,11 @@
+[package]
+name = "csvslice-core"
+version.workspace = true
+edition.workspace = true
+description = "Zero-dependency Rust UTF-8 CSV parser, column projector, filter, stats, and JSONL converter"
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme = "../README.md"
+keywords = ["csv", "jsonl", "parser", "cli", "zero-dependency"]
+categories = ["encoding", "parsing", "text-processing"]

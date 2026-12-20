@@ -1,0 +1,17 @@
+[package]
+name = "csvslice"
+version.workspace = true
+edition.workspace = true
+description = "Zero-dependency CLI for selecting, filtering, summarizing, and converting UTF-8 CSV data to JSONL"
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+readme = "../README.md"
+keywords = ["csv", "jsonl", "cli", "data", "zero-dependency"]
+categories = ["command-line-utilities", "text-processing"]
+
+[dependencies]
+csvslice-core = { path = "../csvslice-core" }
+
+[dev-dependencies]
+serde_json = "1"
